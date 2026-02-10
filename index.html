@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SportMash — Ranking de deportes</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<header class="wrap">
+  <h1>SportMash</h1>
+  <p class="sub">Comparación A/B para rankear deportes más vistos en internet</p>
+</header>
+
+<main class="wrap grid">
+
+  <section class="card">
+    <h2>1) Configuración</h2>
+
+    <label>Tipo de audiencia</label>
+    <select id="segmentSelect"></select>
+
+    <label>Contexto de consumo</label>
+    <select id="contextSelect"></select>
+
+    <div class="row">
+      <button id="btnNewPair">Nuevo duelo</button>
+      <button id="btnReset" class="danger">Reiniciar</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>2) Decide</h2>
+
+    <p id="question" class="question">—</p>
+
+    <div class="duel">
+      <button id="btnA" class="pick">
+        <span class="tag">A</span>
+        <span id="labelA">—</span>
+      </button>
+
+      <button id="btnB" class="pick">
+        <span class="tag">B</span>
+        <span id="labelB">—</span>
+      </button>
+    </div>
+
+    <p class="hint">Cada voto modifica el ranking nacional.</p>
+
+    <button id="btnShowTop" class="primary">Ver Top 10</button>
+  </section>
+
+  <section class="card">
+    <h2>3) Ranking</h2>
+    <div id="topBox" class="topbox"></div>
+    <p class="hint">Ranking según audiencia y contexto.</p>
+  </section>
+
+</main>
+
+<footer class="wrap foot">
+  <small>Algoritmo A/B + Elo — percepción digital</small>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
