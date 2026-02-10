@@ -1,0 +1,146 @@
+:root {
+  --bg: #ffffff;
+  --panel: #f4f4f4;
+  --border: #000000;
+  --text: #000000;
+  --muted: #555555;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: system-ui, Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.wrap {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 5px;
+}
+
+.sub {
+  margin-top: 0;
+  color: var(--muted);
+}
+
+.grid {
+  display: grid;
+  gap: 16px;
+}
+
+@media (min-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+.card {
+  background: var(--panel);
+  border: 2px solid var(--border);
+  padding: 16px;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 6px;
+}
+
+select, button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border: 2px solid var(--border);
+  background: white;
+  color: black;
+  font-weight: bold;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e0e0e0;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.danger {
+  background: black;
+  color: white;
+}
+
+.primary {
+  margin-top: 10px;
+}
+
+.question {
+  border: 2px solid black;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.duel {
+  display: grid;
+  gap: 10px;
+}
+
+@media (min-width: 900px) {
+  .duel {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.pick {
+  text-align: left;
+}
+
+.tag {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  border: 2px solid black;
+  text-align: center;
+  line-height: 22px;
+  margin-right: 10px;
+}
+
+.topbox {
+  border: 2px solid black;
+}
+
+.toprow {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px;
+  border-bottom: 1px solid black;
+}
+
+.toprow:last-child {
+  border-bottom: none;
+}
+
+.hint {
+  font-size: 0.85em;
+  color: var(--muted);
+}
+
+.foot {
+  margin-top: 30px;
+  text-align: center;
+  color: var(--muted);
+}
